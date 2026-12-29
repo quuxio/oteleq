@@ -12,4 +12,4 @@ serde_json = { version = "1.0", features = ["raw_value"] }
 tempfile = "3"
 syn = { version = "=3.0.6", features = ["full", "visit"] }
 quote = "=1.0.47"
-proc-macro2 = { version = "=1.0.107", features = ["span-locations"] }
+proc-macro2 = { version = "=1.0.112", features = ["span-locations"] }
